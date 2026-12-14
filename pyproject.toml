@@ -1,0 +1,16 @@
+[project]
+name = "erp-agent-demo"
+version = "1.0.0"
+description = "An AI agent connected to a simulated ERP, with the finance controls it needs: own role, external audit log, idempotent writes and cost per call."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+live = ["anthropic"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,7 @@
+line_id,decision,analyst,note
+B-001,approve,gl.analyst,
+B-002,approve,gl.analyst,
+B-003,approve,gl.analyst,
+B-004,approve,gl.analyst,Matches open invoice INV-1042
+B-005,reject,gl.analyst,Payroll is booked from the payroll journal; this line is matched there
+B-006,approve,gl.analyst,
